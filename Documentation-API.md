@@ -28,10 +28,52 @@ coachingproject.herokuapp.com/api/levels/
 
 ## UserProfile
 
+**user** = utilisateur Django servant à l'authentification (contient username, email, mot de passe)
+
+**displayName** = nom de l'utilisateur à afficher, maximum 50 caractères (required)
+
+**birthdate** = date de naissance (jour/mois/année) utile pour calculer l'âge de l'utilisateur (optional)
+
+**isCoach** = booléen égal à True si l'utilisateur accepte d'être coach (required)
+
+**city** = ville de l'utilisateur sous forme d'une chaîne de 50 caractères maximum (optional)
+
+**description** = texte décrivant l'utilisateur de 400 caractères maximum (optional)
+
+**levels** = niveaux de l'utilisateur (dans les sports qu'il pratique), on indique leurs id lors de la création de l'utilisateur (required)
+
 ## Sport
+
+**name** = nom du sport, maximum 50 caractères (required)
 
 ## Level
 
+**title** = Désignation du niveau (nom officiel ou petit texte descriptif), maximum 100 caractères (required)
+
+**rank** = entier positif indiquant le rang du niveau dans l'ensemble des niveau. 1 pour le niveau le plus fort, nbNiveau pour le niveau le plus faible.
+
+**sport** = lien vers le sport concerné par ce niveau (on utilise l'id) (required)
+
 ## Relation
+Envoyer une demande de coaching, c'est créer une relation qui peut ensuite être activée (demande accepté) ou désactivée (demande refusée, relation arrêtée)
+
+**coach** = lien vers l'utilisateur qui coach (on utilise l'id) (required)
+
+**trainee** = lien vers l'utilisateur qui est coaché (on utilise l'id) (required)
+
+**requestStatus** = booléen pouvant prendre 3 valeurs (True, False et Null). True signifie que la relation a été acceptée, False qu'elle a été refusée ou arrêtée, Null qu'elle est en cours d'acceptation (optional, null par défaut)
+
+**sport** = lien vers le sport pour lequel l'apprenti veut être coaché (on utilise l'id) (required)
+
+**comment** = chaîne de 200 caractères maximum correspondant à un commentaire allant avec la demande de coaching (optional)
+
+**date** =  date de la demande de relation (optional, date de la création de la relation par défaut)
 
 ## Message
+**content** = texte du message
+
+**from_user** = lien vers l'utilisateur qui poste le message (automatiquement l'utilisateur connecté)
+
+**to_relation** = lien vers la relation dans laquelle on poste le message (on utilise l'id) (required)
+
+**time** = moment auquel le message est posté, automatiquement mis à lors de la création du message
