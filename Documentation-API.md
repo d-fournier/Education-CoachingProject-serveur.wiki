@@ -34,7 +34,7 @@ POST coachingproject.herokuapp.com/api/messages/
 
 "content":"Ceci est mon message",
 
-"to_relation":"1"
+"to_relation":1
 
 }
 
