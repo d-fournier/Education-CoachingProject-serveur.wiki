@@ -24,3 +24,14 @@ coachingproject.herokuapp.com/api/sports/
 
 coachingproject.herokuapp.com/api/levels/
 
+# Modèles
+
+## UserProfile
+
+## Sport
+
+## Level
+
+## Relation
+
+## Message
