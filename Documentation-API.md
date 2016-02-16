@@ -55,6 +55,7 @@ POST coachingproject.herokuapp.com/api/relations/
 }
 
 **Requête pour créer un utilisateur**
+
 POST coachingproject.herokuapp.com/api/register/
 
 {
@@ -85,6 +86,27 @@ POST coachingproject.herokuapp.com/api/register/
 
 }
 
+## Requêtes PUT
+
+**Requête pour mettre à jour le profil d'un utilisateur**
+
+PUT coachingproject.herokuapp.com/api/users/1 (pour l'utilisateur 1)
+
+{
+
+"infoAChanger":"nouvelleValeur"
+
+}
+
+**Requête pour mettre à jour une relation**
+
+PUT coachingproject.herokuapp.com/api/relations/1 (pour la relation 1)
+
+{
+
+"requestStatus":"True"
+
+}
 
 # Modèles
 
