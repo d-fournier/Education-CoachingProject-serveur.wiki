@@ -29,19 +29,29 @@ GET coachingproject.herokuapp.com/api/levels/
 **Requête pour créer un message**
 
 POST coachingproject.herokuapp.com/api/messages/
+
 {
+
 "content":"Ceci est mon message",
+
 "to_relation":"1"
+
 }
 
 **Requête pour créer une relation**
 
 POST coachingproject.herokuapp.com/api/relations/
+
 {
+
 "coach":"1",
+
 "trainee":"2",
+
 "sport":"1",
+
 "comment":"Veux-tu être mon coach ?"
+
 }
 
 # Modèles
