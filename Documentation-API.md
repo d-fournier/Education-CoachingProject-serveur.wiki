@@ -54,6 +54,38 @@ POST coachingproject.herokuapp.com/api/relations/
 
 }
 
+**Requête pour créer un utilisateur**
+POST coachingproject.herokuapp.com/api/register/
+
+{
+
+   "username":"sims_user32",
+
+   "email":"oss117@oss.com",
+
+   "password":"sims_project",
+
+   "displayName":"Noel Flantier",
+
+   "birthdate":"1993-03-11",
+
+   "city":"Lyon",
+
+   "isCoach":"true",
+
+   "description":"Sinon, y'a aussi les boules",
+
+   "levels":[
+
+      1,
+
+      2
+
+   ]
+
+}
+
+
 # Modèles
 
 ## UserProfile
