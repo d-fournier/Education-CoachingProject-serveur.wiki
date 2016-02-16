@@ -76,13 +76,7 @@ POST coachingproject.herokuapp.com/api/register/
 
    "description":"Sinon, y'a aussi les boules",
 
-   "levels":[
-
-      1,
-
-      2
-
-   ]
+   "levels":[ 1, 2 ]
 
 }
 
