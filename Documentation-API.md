@@ -34,7 +34,9 @@ POST coachingproject.herokuapp.com/api/messages/
 
 "content":"Ceci est mon message",
 
-"to_relation":"1"
+"to_relation":"1",
+
+"is_pinned":"False"
 
 }
 
@@ -155,3 +157,5 @@ Envoyer une demande de coaching, c'est créer une relation qui peut ensuite êtr
 **to_relation** = lien vers la relation dans laquelle on poste le message (on utilise l'id) (required)
 
 **time** = moment auquel le message est posté, automatiquement mis à lors de la création du message
+
+**is_pinned** = booléen égal à True si le message a été épinglé dans les favoris, False sinon
