@@ -28,7 +28,7 @@ GET coachingproject.herokuapp.com/api/levels/
 ## Requêtes POST
 **Requête pour créer un message**
 
-POST coachingproject.herokuapp.com/api/messages/
+POST coachingproject.herokuapp.com/auth/messages/
 
 {
 
