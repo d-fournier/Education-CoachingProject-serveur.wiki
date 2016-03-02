@@ -67,13 +67,14 @@ POST ```coachingproject.herokuapp.com/api/register/```
 
 **Requêtes pour créer un groupe**
 
-POST```coachingproject.herokuapp.com/api/groups/```
+POST ```coachingproject.herokuapp.com/api/groups/```
 ```json
 {
 "sport":"2",
 "name": "Groupe Numéro 1",
 "description": "Le groupe des plus forts"
-}```
+}
+```
 
 ## Requêtes PUT
 
