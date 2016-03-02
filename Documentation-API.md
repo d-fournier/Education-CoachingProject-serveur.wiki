@@ -25,10 +25,25 @@ GET ```coachingproject.herokuapp.com/api/sports/```
 
 GET ```coachingproject.herokuapp.com/api/levels/```
 
+**Requête pour lister les groupes**
+
+GET ```coachingproject.herokuapp.com/api/groups/```
+
 ## Requêtes POST
+**Requête pour obtenir un token d'authentification**
+
+POST ```coachingproject.herokuapp.com/auth/login/```
+
+```json
+{
+"username":"YourUsername",
+"password":"YourPassword"
+}
+```
+
 **Requête pour créer un message**
 
-POST ```coachingproject.herokuapp.com/auth/messages/```
+POST ```coachingproject.herokuapp.com/api/messages/```
 
 ```json
 {
