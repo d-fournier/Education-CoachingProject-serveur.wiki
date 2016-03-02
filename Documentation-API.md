@@ -7,101 +7,80 @@ GET ```coachingproject.herokuapp.com/api/users/?keywords=example&coach=true&spor
 
 **Requête pour lister les relations de l'utilisateur connecté**
 
-GET coachingproject.herokuapp.com/api/relations/
+GET ```coachingproject.herokuapp.com/api/relations/```
 
 **Requête pour lister les messages d'une relation (exemple de la relation dont l'id est 3)**
 
-GET coachingproject.herokuapp.com/api/relations/3/messages/
+GET ```coachingproject.herokuapp.com/api/relations/3/messages/```
 
 **Requête pour lister tous les messages de l'utilisateur connecté (mais pas besoin a priori)**
 
-GET coachingproject.herokuapp.com/api/messages/
+GET ```coachingproject.herokuapp.com/api/messages/```
 
 **Requête pour lister les sports**
 
-GET coachingproject.herokuapp.com/api/sports/
+GET ```coachingproject.herokuapp.com/api/sports/```
 
 **Requête pour lister les niveaux**
 
-GET coachingproject.herokuapp.com/api/levels/
+GET ```coachingproject.herokuapp.com/api/levels/```
 
 ## Requêtes POST
 **Requête pour créer un message**
 
-POST coachingproject.herokuapp.com/auth/messages/
+POST ```coachingproject.herokuapp.com/auth/messages/```
 
+```json
 {
-
 "content":"Ceci est mon message",
-
 "to_relation":"1",
-
 "is_pinned":"False"
-
 }
-
+```
 **Requête pour créer une relation**
 
-POST coachingproject.herokuapp.com/api/relations/
-
+POST ```coachingproject.herokuapp.com/api/relations/```
+```json
 {
-
 "coach":"1",
-
 "trainee":"2",
-
 "sport":"1",
-
 "comment":"Veux-tu être mon coach ?"
-
 }
-
+```
 **Requête pour créer un utilisateur**
 
-POST coachingproject.herokuapp.com/api/register/
-
+POST ```coachingproject.herokuapp.com/api/register/```
+```json
 {
-
    "username":"sims_user32",
-
    "email":"oss117@oss.com",
-
    "password":"sims_project",
-
    "displayName":"Noel Flantier",
-
    "birthdate":"1993-03-11",
-
    "city":"Lyon",
-
    "isCoach":"true",
-
    "description":"Sinon, y'a aussi les boules",
-
    "levels":[ 1, 2 ]
-
 }
-
+```
 ## Requêtes PUT
 
 **Requête pour mettre à jour le profil d'un utilisateur**
 
-PUT coachingproject.herokuapp.com/api/users/1 (pour l'utilisateur 1)
-
+PUT ```coachingproject.herokuapp.com/api/users/1 (pour l'utilisateur 1)```
+```json
 {
-
 "infoAChanger":"nouvelleValeur"
-
 }
+```
 
 **Requête pour mettre à jour une relation**
 
-PUT coachingproject.herokuapp.com/api/relations/1 (pour la relation 1)
-
+PUT ```coachingproject.herokuapp.com/api/relations/1 (pour la relation 1)```
+```json
 {
-
 "requestStatus":"True"
-
 }
 
 # Modèles
