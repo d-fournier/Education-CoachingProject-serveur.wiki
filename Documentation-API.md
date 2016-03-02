@@ -76,6 +76,15 @@ POST ```coachingproject.herokuapp.com/api/groups/```
 }
 ```
 
+**Requêtes pour ajouter des utilisateurs à un groupe**
+
+POST ```coachingproject.herokuapp.com/api/groups/X/add```avec X l'ID du groupe
+```json
+{
+"users":[1,25,32]
+}
+```
+
 ## Requêtes PUT
 
 **Requête pour mettre à jour le profil d'un utilisateur**
