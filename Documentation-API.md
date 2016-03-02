@@ -3,7 +3,7 @@
 
 **Requête pour lister et filtrer les utilisateurs**
 
-GET coachingproject.herokuapp.com/api/users/?keywords=example&coach=true&sport=4
+GET ```coachingproject.herokuapp.com/api/users/?keywords=example&coach=true&sport=4```
 
 **Requête pour lister les relations de l'utilisateur connecté**
 
