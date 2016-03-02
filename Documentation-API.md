@@ -74,6 +74,7 @@ POST```coachingproject.herokuapp.com/api/groups/```
 "name": "Groupe Numéro 1",
 "description": "Le groupe des plus forts"
 }```
+
 ## Requêtes PUT
 
 **Requête pour mettre à jour le profil d'un utilisateur**
