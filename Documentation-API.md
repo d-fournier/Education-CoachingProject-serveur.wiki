@@ -30,6 +30,23 @@ GET ```coachingproject.herokuapp.com/api/levels/```
 GET ```coachingproject.herokuapp.com/api/groups/```
 
 ## Requêtes POST
+**Requête pour créer un utilisateur**
+
+POST ```coachingproject.herokuapp.com/auth/register/```
+```json
+{
+   "username":"sims_user32",
+   "email":"oss117@oss.com",
+   "password":"sims_project",
+   "displayName":"Noel Flantier",
+   "birthdate":"1993-03-11",
+   "city":"Lyon",
+   "isCoach":"true",
+   "description":"Sinon, y'a aussi les boules",
+   "levels":[ 1, 2 ]
+}
+```
+
 **Requête pour obtenir un token d'authentification**
 
 POST ```coachingproject.herokuapp.com/auth/login/```
@@ -61,22 +78,6 @@ POST ```coachingproject.herokuapp.com/api/relations/```
 "trainee":"2",
 "sport":"1",
 "comment":"Veux-tu être mon coach ?"
-}
-```
-**Requête pour créer un utilisateur**
-
-POST ```coachingproject.herokuapp.com/api/register/```
-```json
-{
-   "username":"sims_user32",
-   "email":"oss117@oss.com",
-   "password":"sims_project",
-   "displayName":"Noel Flantier",
-   "birthdate":"1993-03-11",
-   "city":"Lyon",
-   "isCoach":"true",
-   "description":"Sinon, y'a aussi les boules",
-   "levels":[ 1, 2 ]
 }
 ```
 
