@@ -103,6 +103,7 @@ PUT ```coachingproject.herokuapp.com/api/relations/1 (pour la relation 1)```
 {
 "requestStatus":"True"
 }
+```
 
 # Modèles
 
