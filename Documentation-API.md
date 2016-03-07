@@ -29,6 +29,18 @@ GET ```coachingproject.herokuapp.com/api/levels/```
 
 GET ```coachingproject.herokuapp.com/api/groups/```
 
+**Requête pour récupérer tous les membres d'un groupe**
+
+GET ```coachingproject.herokuapp.com/api/groups/X/members```
+
+**Requête pour récupérer tous les membres en attente de joindre un groupe**
+
+GET ```coachingproject.herokuapp.com/api/groups/X/pending_members```
+
+**Requête pour récupérer tous les messages d'un groupe**
+
+GET ```coachingproject.herokuapp.com/api/groups/X/messages```
+
 ## Requêtes POST
 **Requête pour créer un utilisateur**
 
@@ -92,12 +104,20 @@ POST ```coachingproject.herokuapp.com/api/groups/```
 }
 ```
 
-**Requêtes pour ajouter des utilisateurs à un groupe**
+**Requêtes pour demander à joindre un groupe**
+
+POST ```coachingproject.herokuapp.com/api/groups/X/join```avec X l'ID du groupe
+```json
+Pas de body
+```
+
+**Requêtes pour accepter/refuser les demandes à joindre un groupe**
 
 POST ```coachingproject.herokuapp.com/api/groups/X/add```avec X l'ID du groupe
 ```json
 {
-"users":[1,25,32]
+"user":12,
+"accepted":true
 }
 ```
 
