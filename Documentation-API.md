@@ -116,7 +116,7 @@ Pas de body
 POST ```coachingproject.herokuapp.com/api/groups/X/add```avec X l'ID du groupe
 ```json
 {
-"user":12,
+"users":[12,25],
 "accepted":true
 }
 ```
