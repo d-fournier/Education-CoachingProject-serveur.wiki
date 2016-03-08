@@ -25,9 +25,9 @@ GET ```coachingproject.herokuapp.com/api/sports/```
 
 GET ```coachingproject.herokuapp.com/api/levels/```
 
-**Requête pour lister les groupes publics**
+**Requête pour lister et filter les groupes publics**
 
-GET ```coachingproject.herokuapp.com/api/groups/```
+GET ```coachingproject.herokuapp.com/api/groups/?keywords=example&city=Lyon&sport=4```
 
 **Requête pour lister les groupes de l'utilisateur connecté (publics + privés)**
 
