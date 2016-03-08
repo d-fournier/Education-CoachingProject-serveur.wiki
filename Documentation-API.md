@@ -163,7 +163,7 @@ PUT ```coachingproject.herokuapp.com/api/relations/1 (pour la relation 1)```
 }
 ```
 
-# Modèles
+# Modèles (Totalement pas à jour)
 
 ## UserProfile
 
