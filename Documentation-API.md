@@ -25,7 +25,7 @@ GET ```coachingproject.herokuapp.com/api/sports/```
 
 GET ```coachingproject.herokuapp.com/api/levels/```
 
-**Requête pour lister les groupes**
+**Requête pour lister les groupes publics**
 
 GET ```coachingproject.herokuapp.com/api/groups/```
 
@@ -113,11 +113,29 @@ Pas de body
 
 **Requêtes pour accepter/refuser les demandes à joindre un groupe**
 
-POST ```coachingproject.herokuapp.com/api/groups/X/add```avec X l'ID du groupe
+POST ```coachingproject.herokuapp.com/api/groups/X/accept_join```avec X l'ID du groupe
 ```json
 {
 "users":[12,25],
 "accepted":true
+}
+```
+
+**Requêtes pour accepter/refuser une invitation à un groupe (Fait côté non-membre du groupe)**
+
+POST ```coachingproject.herokuapp.com/api/groups/X/accept_invite```avec X l'ID du groupe
+```json
+{
+"accepted":true
+}
+```
+
+**Requêtes pour inviter des users à un groupe (Fait côté admin du groupe)**
+
+POST ```coachingproject.herokuapp.com/api/groups/X/invite```avec X l'ID du groupe
+```json
+{
+"users":[25,35]
 }
 ```
 
