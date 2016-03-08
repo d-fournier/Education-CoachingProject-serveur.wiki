@@ -160,6 +160,7 @@ PUT ```coachingproject.herokuapp.com/api/relations/1 (pour la relation 1)```
 ```json
 {
 "requestStatus":"True"
+"active":"True"
 }
 ```
 
