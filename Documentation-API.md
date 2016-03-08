@@ -29,7 +29,7 @@ GET ```coachingproject.herokuapp.com/api/levels/```
 
 GET ```coachingproject.herokuapp.com/api/groups/```
 
-**Requête pour lister les groupes du user connecté (publics + privés)**
+**Requête pour lister les groupes de l'utilisateur connecté (publics + privés)**
 
 GET ```coachingproject.herokuapp.com/api/groups/my_groups```
 
